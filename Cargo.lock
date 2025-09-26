@@ -890,7 +890,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-gdscript"
 version = "6.0.0"
-source = "git+https://github.com/NathanLovato/tree-sitter-gdscript.git?branch=gdquest%2FGDScript-formatter#4a4d11e8e7849f0118e3e2a4eeca65e05532376e"
+source = "git+https://github.com/eljamm/tree-sitter-gdscript.git?branch=fix%2Fformatter-darwin-test#3b1e5b1c99be963421b02cc40f6c209eaa620f1f"
 dependencies = [
  "cc",
  "tree-sitter-language",
